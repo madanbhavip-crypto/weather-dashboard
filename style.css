@@ -1,0 +1,84 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', Arial, sans-serif;
+  background: #eef1f6;
+  color: #16213a;
+  max-width: 500px;
+  margin: 40px auto;
+  padding: 0 20px;
+}
+
+h1 {
+  font-size: 24px;
+  margin-bottom: 20px;
+}
+
+#searchForm {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 20px;
+}
+
+#cityInput {
+  flex: 1;
+  padding: 10px 14px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 15px;
+}
+
+#searchForm button {
+  padding: 10px 18px;
+  border: none;
+  border-radius: 6px;
+  background: #16213a;
+  color: white;
+  font-size: 15px;
+  cursor: pointer;
+}
+
+#searchForm button:hover {
+  background: #2a3a5f;
+}
+
+.current-weather {
+  background: white;
+  border-radius: 12px;
+  padding: 20px;
+  text-align: center;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+}
+
+.current-weather h2 {
+  margin: 0 0 10px;
+  font-size: 18px;
+}
+
+.current-weather .temp {
+  font-size: 48px;
+  font-weight: bold;
+  margin: 10px 0;
+}
+
+.forecast {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 8px;
+  margin-top: 16px;
+}
+
+.day-card {
+  background: white;
+  border-radius: 10px;
+  padding: 10px 4px;
+  text-align: center;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+}
+
+.day-card p {
+  margin: 4px 0;
+  font-size: 13px;
+}
