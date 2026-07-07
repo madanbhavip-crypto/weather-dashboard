@@ -8,7 +8,7 @@ A simple weather dashboard built with vanilla HTML, CSS, and JavaScript.
 - Uses the free Open-Meteo API (no API key required)
 
 ## Live demo
-[Add your Netlify link here]
+[https://endearing-lollipop-ff62c1.netlify.app](https://endearing-lollipop-ff62c1.netlify.app)
 
 ## What I learned
 - Working with async/await and fetch()
